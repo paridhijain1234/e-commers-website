@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+:root {
+    --main-bg-color: rgb(48, 41, 250);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background: var(--main-bg-color);
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: bold;
+    height: 50px;
+    width: auto;
+}
+
+li {
+    list-style: none;
+    padding: 0px 17px;
+}
+
+nav {
+    display: flex;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+
+    width: 88px;
+    padding: 12px 25px;
+}
+
+nav ul {
+    height: 53px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+
+}
+
+nav ul li a:hover {
+    color: rgb(152, 228, 249);
+
+    font-weight: bolder;
+
+}
+
+.search {
+    display: flex;
+    align-items: center;
+}
+
+.search input {
+    width: 400px;
+    height: 20px;
+    border-radius: 4px;
+    margin: 0 24px 0 20px;
+    padding: 0 12px;
+}
+
+.container {
+    min-height: calc(100vh - 50px - 10vh);
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: rgb(125, 172, 238);
+}
+
+.slider {
+    margin: 0;
+    width: 80vw;
+    margin: 12px 0;
+
+}
+
+.slider img {
+    margin: 12px 0;
+}
+
+.card {
+    max-width: 91vw;
+    margin: 0 25px;
+    background-color: blanchedalmond;
+
+}
+
+.card:hover {
+    background-color: rgb(247, 211, 159);
+}
+
+.card-item {
+    display: inline-flex;
+    text-align: center;
+    flex-direction: row;
+    margin: 0 15px;
+}
+
+.card h2 {
+    font-family: "Lato", sans-serif;
+}
+
+my-1 {
+    margin: 5px 0;
+    text-align: center;
+}
+
+.cards {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 31px;
+    overflow: hidden;
+
+
+}
+
+.card-item lines {
+    flex-direction: row;
+}
+
+
+footer {
+    height: 10vh;
+    background-color: var(--main-bg-color);
+    color: white;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    margin: 0;
+    
+}
